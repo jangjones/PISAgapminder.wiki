@@ -13,8 +13,8 @@ getwd()
 setwd("") 
 
 
-# Column 1 MUST be a string/name
-# Column 2 MUST be a(n extra) timevar [eg, time; with column 3 being year]
+Column 1 MUST be a string/name
+Column 2 MUST be a(n extra) timevar [eg, time; with column 3 being year]
 
 PISAdata <- read.csv("allpisa.csv",
   header = TRUE,
